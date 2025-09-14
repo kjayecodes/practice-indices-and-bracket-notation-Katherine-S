@@ -1,0 +1,52 @@
+//Task 1: Create a multidimensional array with 9 books/movies.
+let library = [
+["The Da Vinci Code", "Fifty Shades of Grey", "The Alchemist"],
+["The Hunger Games", "Divergent", "The Maze Runner"],
+["To Kill a Mockingbird", "1984", "The Great Gatsby"]
+] // 3x3 array
+
+//Task 2: Access and log all elements in the array using bracket notation with numbers.
+console.log(library[0][0]); // The Da Vinci Code
+console.log(library[0][1]); // Fifty Shades of Grey 
+console.log(library[0][2]); // The Alchemist
+console.log(library[1][0]); // The Hunger Games
+console.log(library[1][1]); // Divergent
+console.log(library[1][2]); // The Maze Runner
+console.log(library[2][0]); // To Kill a Mockingbird
+console.log(library[2][1]); // 1984
+console.log(library[2][2]); // The Great Gatsby 
+
+//Task 3:  Access and log all the elements in the array using bracket notation with variables as indices. Use the variables row and item.
+let shelf = 0; // First row
+let media = 0; // First item
+console.log(library[shelf][media]); // The Da Vinci Code
+shelf = 0; // First row
+media = 1; // Second item
+console.log(library[shelf][media]); // Fifty Shades of Grey
+shelf = 0; // First row
+media = 2; // Third item
+console.log(library[shelf][media]); // The Alchemist
+shelf = 1; // Second row
+media = 0; // First item
+console.log(library[shelf][media]); // The Hunger Games
+shelf = 1; // Second row
+media = 1; // Second item
+console.log(library[shelf][media]); // Divergent
+shelf = 1; // Second row
+media = 2; // Third item
+console.log(library[shelf][media]); // The Maze Runner
+shelf = 2; // Third row
+media = 0; // First item
+console.log(library[shelf][media]); // To Kill a Mockingbird
+shelf = 2; // Third row
+media = 1; // Second item
+console.log(library[shelf][media]); // 1984
+shelf = 2; // Third row
+media = 2; // Third item
+console.log(library[shelf][media]); // The Great Gatsby
+
+//Task 4: Write a loop that prints all the items on the second shelf (row 1).
+let row = 1; // Second row
+for (let item = 0; item < library[row].length; item++) {
+    console.log(library[row][item]);
+} // The Hunger Games, Divergent, The Maze Runner
